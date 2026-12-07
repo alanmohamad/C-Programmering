@@ -1,0 +1,11 @@
+/home/eleanor/Documents/Teaching/LEU483_git/leu483/Exercises/Teacher/set1/ex_multiplication/main.c
+/home/eleanor/Documents/Teaching/LEU483_git/leu483/Exercises/Teacher/set1/ex_coin/main.c
+/home/eleanor/Documents/Teaching/LEU483_git/leu483/Exercises/Teacher/set1/ex_dice/main.c
+/home/eleanor/Documents/Teaching/LEU483_git/leu483/Exercises/Teacher/set1/ex_fixme/main.c
+/home/eleanor/Documents/Teaching/LEU483_git/leu483/Exercises/Teacher/set1/ex_sum_avg/main.c
+/home/eleanor/Documents/Teaching/LEU483_git/leu483/Exercises/Teacher/set1/ex_printtext/main.c
+/home/eleanor/Documents/Teaching/LEU483_git/leu483/Exercises/Teacher/set1/ex_numberseries/main.c
+/home/eleanor/Documents/Teaching/LEU483_git/leu483/Exercises/Teacher/set1/ex_systembolaget/main.c
+/home/eleanor/Documents/Teaching/LEU483_git/leu483/Exercises/Teacher/set1/ex_digits/main.c
+/home/eleanor/Documents/Teaching/LEU483_git/leu483/Exercises/Teacher/set1/ex_convertangle/main.c
+/home/eleanor/Documents/Teaching/LEU483_git/leu483/Exercises/Teacher/set1/ex_rectangle/main.c

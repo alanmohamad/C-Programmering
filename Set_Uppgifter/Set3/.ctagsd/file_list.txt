@@ -1,0 +1,11 @@
+/home/eleanor/Documents/Teaching/LEU483_git/leu483/Exercises/Student/set3/ex_sort_int/main.c
+/home/eleanor/Documents/Teaching/LEU483_git/leu483/Exercises/Student/set3/ex_tricky_ptrs/main.c
+/home/eleanor/Documents/Teaching/LEU483_git/leu483/Exercises/Student/set3/ex_switch/main.c
+/home/eleanor/Documents/Teaching/LEU483_git/leu483/Exercises/Student/set3/ex_ptr_basics/main.c
+/home/eleanor/Documents/Teaching/LEU483_git/leu483/Exercises/Student/set3/ex_alphabet/main.c
+/home/eleanor/Documents/Teaching/LEU483_git/leu483/Exercises/Student/set3/sample_ptr_func/main.c
+/home/eleanor/Documents/Teaching/LEU483_git/leu483/Exercises/Student/set3/ex_xmas_tree/main.c
+/home/eleanor/Documents/Teaching/LEU483_git/leu483/Exercises/Student/set3/ex_int_ptr/main.c
+/home/eleanor/Documents/Teaching/LEU483_git/leu483/Exercises/Student/set3/sample_ptr/main.c
+/home/eleanor/Documents/Teaching/LEU483_git/leu483/Exercises/Student/set3/ex_shift/main.c
+/home/eleanor/Documents/Teaching/LEU483_git/leu483/Exercises/Student/set3/ex_dice_ptrs/main.c

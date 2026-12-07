@@ -1,0 +1,1 @@
+This text is the file input_ex_file.txt
