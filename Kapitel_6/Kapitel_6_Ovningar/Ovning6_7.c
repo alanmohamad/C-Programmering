@@ -14,4 +14,4 @@ int main(){
     scanf("%d", &n);
     draw_line(n);
     return 0;
-}
+} 
