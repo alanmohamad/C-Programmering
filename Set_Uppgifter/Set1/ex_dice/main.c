@@ -6,10 +6,11 @@ int main() {
     
     // Initialise the random number generator
     srand((unsigned int)time(NULL));
-
-    int dice;
     
-    // TODO
+    for(int i = 0; i < 5; i++) {
+        int dice = rand() % 6 + 1;
+        printf(" %d", dice);
+    }
     
     return 0;
 }
