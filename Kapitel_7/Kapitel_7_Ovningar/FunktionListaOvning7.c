@@ -1,5 +1,5 @@
 #include "FunktionListaOvning7.h"
-#include <stdio.h>
+#include <stdio.h> 
 double nfak(int n){
     if(n<0){
         printf("Fakultet är inte definierad för negativa tal.\n");
