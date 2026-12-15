@@ -28,8 +28,12 @@ int main() {
     scanf("%lf", &c);
 
     double discriminant;
+    
 
     // TODO
+    discriminant = sqrt(b * b - 4 * a * c);
+    double x1= (-b - discriminant)/2*a;
+    double x2 = (-b  + discriminant)/2*a;
 
     if( discriminant > 0){
         printf("There are two distinct real roots ");
@@ -39,6 +43,6 @@ int main() {
         printf("There are two equal real roots ");
     }
 
-    //printf("x1 = %f, x2 = %f\n", x1, x2);
+    printf("x1 = %f, x2 = %f\n", x1, x2);
     return 0;
 }
