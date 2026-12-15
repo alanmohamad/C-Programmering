@@ -15,7 +15,9 @@ int main() {
     printf("Input n : ");
     scanf("%d", &n);
 
-    // TODO
+    for(int i=0; i<=n; i++){
+        sum +=i;
+    }
 
     printf("Sum 1 to %d = %d\n", n, sum);
 
