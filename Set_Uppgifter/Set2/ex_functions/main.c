@@ -57,7 +57,7 @@ int main() {
     // TODO Uncomment one at a time, all should print ok
     CHECK_IF_EPS_EQUAL(avg(1.0, 1.0, 1.0), 1.0);   // Average is 1.0
     CHECK_IF_EPS_EQUAL(avg(1.5, 2.0, 4.0), 2.5);
-    /*
+    
 
     CHECK_IF_EPS_EQUAL(rectangle(4.0, 5.0), 20.0);
     CHECK_IF_EPS_EQUAL(rectangle(33.3, 3.0), 99.9);
@@ -83,7 +83,7 @@ int main() {
 
     CHECK_IF_EQUAL(digit_sum(11111), 5);
     CHECK_IF_EQUAL(digit_sum(12345), 15);
-    */
+     
     return 0;
 }
 
@@ -92,6 +92,66 @@ int main() {
 
 int square(int i) {
 // TODO
+return i * i;
 }
 
-// TODO Add function definitions here
+float avg(float i, float j, float k){
+    return (i+j+k)/3;
+}
+
+// This is the same as ex_rectangle in set1. Just make a function out of it
+float rectangle(float width, float height){
+    return height * width;
+}
+
+// This is about the same as ex_convertangle in set1.
+float deg_to_rad(float deg){
+    return deg * PI / 180;
+}
+
+// Absolute value
+int absolute(int i){
+    int a = abs(i);
+    return a;
+}
+
+// This is the same as ex_factorial.
+long long factorial(int n){
+    long long result = 1;
+
+    for(int i = 1; i <= n; i++){
+        result *= i;
+    }
+
+    return result;
+}
+
+// The power function for positive int's only
+int pow_int(int base, int exp){
+    return pow(base, exp);
+}
+
+// Count how many digits there are in a number
+int n_digits(int number){
+    int a=0;
+    while (number > 0)
+    {
+        number = number /10;
+        a++;
+    }
+    return a;
+    
+}
+
+// The sum of the digits in some number
+int digit_sum(int number){
+    int sum=0;
+    int a=0;
+    while(number >0){
+        a = number %10;
+        sum +=a;
+        number =number /10;
+    }
+    return sum;
+}
+
