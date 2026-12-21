@@ -22,5 +22,13 @@ int main() {
   scanf("%d", &purchase_cost);
 
   // TODO Write your logic here.
+  if(account_balance >= purchase_cost ||
+   (credit_factor > min_credit_factor &&
+    account_balance >= purchase_cost * credit_factor)){
+    printf("OK");
+ }
+  else{
+    printf("Not OK");
+}
   return 0;
 }

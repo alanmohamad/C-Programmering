@@ -24,6 +24,9 @@ int main() {
     total_price = coffees * 35.0;
 
     // TODO
+    discount_fraction = 1 - ((double) discount / 100)  ;
+    discounted_price = discount_fraction * total_price;
+    discounted_price = (int)(discounted_price + 0.5);
     
     printf("\nTotal cost before discount: %.2f kr\n", total_price);
     printf("Total cost after discount: %.2f kr\n", discounted_price);
