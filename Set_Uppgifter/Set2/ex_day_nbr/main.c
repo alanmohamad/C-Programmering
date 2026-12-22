@@ -17,7 +17,7 @@ void test();
 
 
 int main() {
-    //test();                // <--------- Uncomment to test only
+    test();                // <--------- Uncomment to test only
 
     int year;
     int month;
@@ -47,12 +47,19 @@ int main() {
 
 
 // TODO Function definitions
+int get_day_nbr(int year, int month, int day){
+    if (year % 400 == 0 || (year % 4 == 0 && year % 100 != 0)) {
+        
+    } else {
+        return 365;
+    }
+}
 
 #define CHECK_IF_EQUAL(V1, V2) V1 == V2 ? printf("ok\n") : printf("not ok\n")
 
 void test(){
     // TODO
-    // CHECK_IF_EQUAL( ...), 31);
+    //CHECK_IF_EQUAL( 30), 31);
 
     // Etc tests as needed
 
