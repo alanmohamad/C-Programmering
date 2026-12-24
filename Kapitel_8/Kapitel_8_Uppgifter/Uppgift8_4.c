@@ -10,7 +10,6 @@ int min_memcmp(double a[], double b[], int n)
             return 1;
         }
     }
-
     return 0;
 }
 
