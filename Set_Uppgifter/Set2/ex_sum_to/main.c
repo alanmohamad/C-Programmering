@@ -16,10 +16,12 @@ int main() {
     scanf("%d", &n);
 
     for(int i=0; i<=n; i++){
-        sum +=i;
+        sum += i;
     }
 
-    printf("Sum 1 to %d = %d\n", n, sum);
+    printf("Sum 1 to %d = %d", n, sum);
+   
+
 
     return 0;
 }
